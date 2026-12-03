@@ -65,6 +65,71 @@
   "added": "2026-12-01"
  },
  {
+  "id": "9d121a87620445a5",
+  "title": "Mechanochemical Iron‐Mediated Reductive Ring Opening of Aziridines With Nitroarenes for the Synthesis of Vicinal Diamines",
+  "authors": [
+   "Hongxu Liu",
+   "Guanxuan Yang",
+   "Yuxin Xia",
+   "Yijie Wang",
+   "Kun Zhang",
+   "Guohua Liu"
+  ],
+  "journal": "Advanced Synthesis & Catalysis",
+  "publisher": "Wiley",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1002/adsc.70908",
+  "url": "https://doi.org/10.1002/adsc.70908",
+  "source": "openalex",
+  "categories": [
+   "Mechanism & Kinetics",
+   "Ball Milling & Grinding",
+   "In-Situ Monitoring"
+  ],
+  "tags": [
+   "In-Situ",
+   "Mechanical Activation",
+   "Mechanochemistry",
+   "Milling"
+  ],
+  "relevance_score": 64,
+  "affiliations": [
+   "Shanghai Normal University"
+  ],
+  "added": "2026-12-03"
+ },
+ {
+  "id": "416b2726b19e47ca",
+  "title": "Sustainable solid-state vs. liquid-phase ion exchange for MnSO₄/Bentonite nanocomposites: rapid photo-Fenton-like degradation of Methylene Blue, kinetics, RSM optimisation, and reusability",
+  "authors": [
+   "Mohammed Jaafar Ali Alatabe",
+   "Mohammad Ghorbanpour",
+   "Ali Farzi"
+  ],
+  "journal": "Indian Chemical Engineer",
+  "publisher": "Taylor & Francis",
+  "published": "2026-11-30",
+  "year": 2026,
+  "doi": "10.1080/00194506.2026.2766459",
+  "url": "https://doi.org/10.1080/00194506.2026.2766459",
+  "source": "openalex",
+  "categories": [
+   "Green & Solvent-Free Chemistry",
+   "Mechanocatalysis & Mechanoredox"
+  ],
+  "tags": [
+   "Catalyst",
+   "Mechanochemistry",
+   "Solvent-Free"
+  ],
+  "relevance_score": 54,
+  "affiliations": [
+   "University of Tabriz"
+  ],
+  "added": "2026-12-03"
+ },
+ {
   "id": "3fb4e32781d8df87",
   "title": "Selective Semi-Hydrogenation of Alkynes Over Palladium Metal via Direct Mechanocatalysis.",
   "authors": [
@@ -1592,6 +1657,37 @@
    "University of Isfahan"
   ],
   "added": "2026-11-21"
+ },
+ {
+  "id": "af2f8512230c9ff2",
+  "title": "Friction and Wear of Lubricating Oil with Black Phosphorus-Fullerene Nanocomposites.",
+  "authors": [
+   "Fanfan Lv",
+   "Wei Wang",
+   "Yuan Gao",
+   "Kuaishe Wang"
+  ],
+  "journal": "Langmuir : the ACS journal of surfaces and colloids",
+  "publisher": "",
+  "published": "2026-11-20",
+  "year": 2026,
+  "doi": "10.1021/acs.langmuir.6c05082",
+  "url": "https://doi.org/10.1021/acs.langmuir.6c05082",
+  "source": "pubmed",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Computational & Data-Driven",
+   "In-Situ Monitoring"
+  ],
+  "tags": [
+   "Ball Milling",
+   "In-Situ",
+   "Milling",
+   "Molecular Dynamics"
+  ],
+  "relevance_score": 48,
+  "affiliations": [],
+  "added": "2026-12-03"
  },
  {
   "id": "5b1807378e890f43",
