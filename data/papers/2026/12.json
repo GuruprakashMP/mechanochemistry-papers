@@ -1,5 +1,40 @@
 [
  {
+  "id": "a5b7926d1b4044bf",
+  "title": "Pharmaceutical Co-Crystals: Recent Advances in Improving Solubility, Dissolution and Bioavailability of Poorly Water-Soluble Drugs",
+  "authors": [
+   "Shital Kundalik Shendage",
+   "Sumit Sanjay Kharat",
+   "Bhagyshri Karande",
+   "Nagaraju Potnuri"
+  ],
+  "journal": "International Journal for Research in Applied Science and Engineering Technology",
+  "publisher": "International Journal for Research in Applied Science and Engineering Technology (IJRASET)",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.22214/ijraset.2026.86102",
+  "url": "https://doi.org/10.22214/ijraset.2026.86102",
+  "source": "openalex",
+  "categories": [
+   "Liquid-Assisted Grinding",
+   "Cocrystals & Pharmaceutical Solids",
+   "Ball Milling & Grinding",
+   "In-Situ Monitoring",
+   "Reactor Engineering & Scale-up"
+  ],
+  "tags": [
+   "Cocrystallization",
+   "Cocrystals",
+   "Grinding",
+   "Liquid-Assisted Grinding",
+   "PXRD",
+   "Scale-up"
+  ],
+  "relevance_score": 72,
+  "affiliations": [],
+  "added": "2026-12-08"
+ },
+ {
   "id": "eb835ef5e6dace00",
   "title": "Mechanochemical Activation of Subcomponent Self-Assembled Fe4L6 Metallosupramolecular Cages.",
   "authors": [
@@ -28,6 +63,128 @@
   "relevance_score": 71,
   "affiliations": [],
   "added": "2026-12-07"
+ },
+ {
+  "id": "ea38fc8421ea63de",
+  "title": "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes.",
+  "authors": [
+   "Mingliang Yu",
+   "Jing Wang",
+   "Xiaolin Liu",
+   "Bo Li",
+   "Hongchang Hao",
+   "Hsin-Mei Kao",
+   "Jinghao Huang",
+   "Ankit Kumar Yadav",
+   "Nan Zhang",
+   "Weiran Zhang",
+   "Qiu Zhang",
+   "Tengrui Wang",
+   "Matthew Li",
+   "Mu-Huai Lu",
+   "Min Soo Jung",
+   "Zhichen Xue",
+   "Yukio Cho",
+   "Min-Jae Kim",
+   "Guangxia Feng",
+   "Junyan Li",
+   "Yufei Yang",
+   "Ziang Jiang",
+   "Yongwen Sun",
+   "Yang Yang",
+   "Yiming Sui",
+   "Yaobin Xu",
+   "Zengqing Zhuo",
+   "Wanli Yang",
+   "Kyriakos C Stylianou",
+   "Chih-Hung Chang"
+  ],
+  "journal": "Nature materials",
+  "publisher": "",
+  "published": "2026-12-07",
+  "year": 2026,
+  "doi": "10.1038/s41563-026-02818-w",
+  "url": "https://doi.org/10.1038/s41563-026-02818-w",
+  "source": "pubmed",
+  "categories": [
+   "General Mechanochemistry"
+  ],
+  "tags": [
+   "Mechanochemistry"
+  ],
+  "relevance_score": 42,
+  "affiliations": [],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "afcf402fc5a23743",
+  "title": "Copper-Mediated Mechanochemical Nitrile Reduction in Mild Conditions Using Ammonia Borane and in silico Mechanistic Studies",
+  "authors": [
+   "Andrea Casagrande",
+   "Yingzi Li",
+   "Laurence Brandon",
+   "Valérie Flaud",
+   "Dzmitry G. Kananovich",
+   "Riina Aav",
+   "Allan Niidu",
+   "Feliu Maseras",
+   "Evelina Colacino"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-07",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15013475/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15013475/v1",
+  "source": "openalex",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Computational & Data-Driven"
+  ],
+  "tags": [
+   "Ball Milling",
+   "DFT",
+   "Mechanochemistry",
+   "Milling"
+  ],
+  "relevance_score": 71,
+  "affiliations": [
+   "Tallinn University of Technology",
+   "École Nationale Supérieure de Chimie de Montpellier",
+   "Centre National de la Recherche Scientifique",
+   "Institut Charles Gerhardt Montpellier",
+   "Institut Català d'Investigació Química",
+   "Barcelona Institute of Science and Technology"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "8020015b9762a804",
+  "title": "Mechanochemistry, CoGEF and Newton trajectories",
+  "authors": [
+   "Wolfgang Quapp",
+   "Josep María Bofill"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-07",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15013460/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15013460/v1",
+  "source": "openalex",
+  "categories": [
+   "General Mechanochemistry"
+  ],
+  "tags": [
+   "Mechanochemistry"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "Leipzig University",
+   "Instituto de Química Orgánica General",
+   "Universitat de Barcelona"
+  ],
+  "added": "2026-12-08"
  },
  {
   "id": "7f9b21215c7d70f2",
@@ -88,6 +245,77 @@
   "relevance_score": 57,
   "affiliations": [],
   "added": "2026-12-07"
+ },
+ {
+  "id": "53c52c5e35b17121",
+  "title": "From bulk to bright: mechanochemically derived MAPbBr3 nanocrystals for stable green-down color converters.",
+  "authors": [
+   "Caroline Silva Danna",
+   "Harumi Correa-Leiva",
+   "Víctor Mayorga",
+   "Valentina Vergara",
+   "Bárbara Nicoleth Vallejos",
+   "Loreto Troncoso",
+   "Camilo Segura",
+   "Carina Pareja-Rivera",
+   "Jhonatan Rodriguez-Pereira",
+   "Igor O Osorio-Román",
+   "Andrés F Gualdrón-Reyes"
+  ],
+  "journal": "Nanoscale",
+  "publisher": "",
+  "published": "2026-12-07",
+  "year": 2026,
+  "doi": "10.1039/d6nr03068h",
+  "url": "https://doi.org/10.1039/d6nr03068h",
+  "source": "pubmed",
+  "categories": [
+   "Green & Solvent-Free Chemistry",
+   "Mechanical Alloying & Materials"
+  ],
+  "tags": [
+   "Mechanochemistry",
+   "Perovskites",
+   "Solvent-Free"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "507d6ca1f2baf9fe",
+  "title": "THE LOJJY THEORY — NANOTECHNOLOGY A Comparative Conceptual Atlas of Nanoscale Phenomena and Unexplained Nanoscale Mysteries Through Lojjy Theory",
+  "authors": [
+   "Hamed A. Hamdi"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "publisher": "European Organization for Nuclear Research",
+  "published": "2026-12-07",
+  "year": 2026,
+  "doi": "10.5281/zenodo.24932527",
+  "url": "https://doi.org/10.5281/zenodo.24932527",
+  "source": "openalex",
+  "categories": [
+   "Green & Solvent-Free Chemistry",
+   "Piezo- & Tribocatalysis",
+   "Reactor Engineering & Scale-up",
+   "Ball Milling & Grinding",
+   "Mechanical Alloying & Materials"
+  ],
+  "tags": [
+   "Contact Electrification",
+   "Green Synthesis",
+   "Mechanochemistry",
+   "Milling",
+   "Nanoparticles",
+   "Scale-up",
+   "Tribochemistry"
+  ],
+  "relevance_score": 64,
+  "affiliations": [
+   "University of Basrah"
+  ],
+  "added": "2026-12-08"
  },
  {
   "id": "586e52db5bb85882",
