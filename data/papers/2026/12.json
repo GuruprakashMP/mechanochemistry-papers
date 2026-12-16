@@ -35,6 +35,105 @@
   "added": "2026-12-08"
  },
  {
+  "id": "c1de1c025884f745",
+  "title": "Liquid-Assisted Mechanochemical Synthesis of Metal Azolate Framework-6 through Controlled Polymorph Formation.",
+  "authors": [
+   "Sumrannit P",
+   "Saothayanun TK",
+   "Inchongkol Y",
+   "Atithep T",
+   "Janprakhon S",
+   "Inceesungvorn B",
+   "Bureekaew S."
+  ],
+  "journal": "Inorganic chemistry",
+  "publisher": "",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1021/acs.inorgchem.6c04790",
+  "url": "https://doi.org/10.1021/acs.inorgchem.6c04790",
+  "source": "europepmc",
+  "categories": [
+   "Liquid-Assisted Grinding",
+   "Cocrystals & Pharmaceutical Solids",
+   "Ball Milling & Grinding",
+   "In-Situ Monitoring",
+   "MOF & Framework Mechanosynthesis"
+  ],
+  "tags": [
+   "Grinding",
+   "Liquid-Assisted Grinding",
+   "Mechanochemistry",
+   "Milling",
+   "PXRD",
+   "Polymorphism",
+   "Porous Materials"
+  ],
+  "relevance_score": 89,
+  "affiliations": [],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "371889a618454023",
+  "title": "Magnetocaloric Effects of Lanthanide-Based Ionic Liquid Formulations.",
+  "authors": [
+   "Hilari JI",
+   "Robert J",
+   "Heinrich B",
+   "Moreno-Pineda E",
+   "Boudalis AK."
+  ],
+  "journal": "The journal of physical chemistry. B",
+  "publisher": "",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1021/acs.jpcb.6c07032",
+  "url": "https://doi.org/10.1021/acs.jpcb.6c07032",
+  "source": "europepmc",
+  "categories": [
+   "General Mechanochemistry"
+  ],
+  "tags": [
+   "Mechanochemistry"
+  ],
+  "relevance_score": 42,
+  "affiliations": [],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "6f31be01ce6f1e61",
+  "title": "Tinkering with calcite-aragonite mechanochemical transformation using malachite",
+  "authors": [
+   "Kairat Kenges",
+   "Matěj Baláž"
+  ],
+  "journal": "Frontiers in Chemistry",
+  "publisher": "Frontiers Media",
+  "published": "2026-12-14",
+  "year": 2026,
+  "doi": "10.3389/fchem.2026.1979367",
+  "url": "https://doi.org/10.3389/fchem.2026.1979367",
+  "source": "openalex",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Cocrystals & Pharmaceutical Solids",
+   "Mechanism & Kinetics"
+  ],
+  "tags": [
+   "Ball-to-Powder Ratio",
+   "Mechanochemistry",
+   "Milling",
+   "Phase Transformation",
+   "Polymorphism"
+  ],
+  "relevance_score": 67,
+  "affiliations": [
+   "Al-Farabi Kazakh National University",
+   "Institute of Geotechnics of the Slovak Academy of Sciences"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "20702d14e4e25931",
   "title": "Size by Design: Oleylamine-Mediated Synthesis of Pt Nanoparticles with On-Demand Tunability",
   "authors": [
@@ -97,6 +196,74 @@
   "relevance_score": 54,
   "affiliations": [],
   "added": "2026-12-14"
+ },
+ {
+  "id": "f40950d505da2a30",
+  "title": "Development and optimization of biocompounds with 20% micronized cellulose for thermoforming applications",
+  "authors": [
+   "Mariana Marques",
+   "Fernando Moura Duarte",
+   "João Ribeiro",
+   "M. Leonor Pequeneza Calado",
+   "Liliana Ferreira",
+   "Andreia Vilela",
+   "Daniela Costa",
+   "Sofia Oliveira",
+   "Catarina I. Faria",
+   "Demétrio Matos",
+   "Renato Reis"
+  ],
+  "journal": "Journal of Thermoplastic Composite Materials",
+  "publisher": "SAGE Publishing",
+  "published": "2026-12-13",
+  "year": 2026,
+  "doi": "10.1177/08927057261517703",
+  "url": "https://doi.org/10.1177/08927057261517703",
+  "source": "openalex",
+  "categories": [
+   "Twin-Screw Extrusion"
+  ],
+  "tags": [
+   "Extrusion",
+   "Twin-Screw Extrusion"
+  ],
+  "relevance_score": 48,
+  "affiliations": [
+   "Universidade Politécnica do Cávado e do Ave",
+   "University of Minho"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "efd07cfbaa25881f",
+  "title": "A SELF-DRIVING LABORATORY FOR CLOSED-LOOP OPTIMIZATION OF THERMOPLASTIC FORMULATIONS",
+  "authors": [
+   "Miguel Hernández-del-Valle",
+   "Petronela Chovancová",
+   "Javier LLorca",
+   "Maciej Harańczyk"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-13",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15013837/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15013837/v1",
+  "source": "openalex",
+  "categories": [
+   "Twin-Screw Extrusion"
+  ],
+  "tags": [
+   "Extrusion",
+   "Twin-Screw Extrusion"
+  ],
+  "relevance_score": 48,
+  "affiliations": [
+   "IMDEA Materials",
+   "Universidad Carlos III de Madrid",
+   "Universidad Politécnica de Madrid"
+  ],
+  "added": "2026-12-16"
  },
  {
   "id": "c134fc13cad2e84a",
