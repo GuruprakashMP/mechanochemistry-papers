@@ -78,6 +78,233 @@
   "added": "2026-12-18"
  },
  {
+  "id": "a412daa30e4b7a86",
+  "title": "Facile Synthesis of Amorphous PolyMOFs for Molecular Sieving.",
+  "authors": [
+   "Fathy Attia",
+   "Vinh T Bui",
+   "Shweta Singh",
+   "Jiaheng Mo",
+   "Won-Il Lee",
+   "Shixian Ha",
+   "Kim Kisslinger",
+   "Matthew R Crawley",
+   "Timothy R Cook",
+   "Chang-Yong Nam",
+   "Haiqing Lin"
+  ],
+  "journal": "ACS applied materials & interfaces",
+  "publisher": "",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "10.1021/acsami.6c18442",
+  "url": "https://doi.org/10.1021/acsami.6c18442",
+  "source": "pubmed",
+  "categories": [
+   "Ball Milling & Grinding",
+   "MOF & Framework Mechanosynthesis"
+  ],
+  "tags": [
+   "Ball Milling",
+   "MOFs",
+   "Milling"
+  ],
+  "relevance_score": 54,
+  "affiliations": [],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "f574dca363bc4c45",
+  "title": "High-Strain-Rate Energy Absorption in Multilayer ABS/Graphene Nanoplatelet Composites: Experiments and Machine Learning Prediction",
+  "authors": [
+   "Mohammad Mansourian-Tabaei",
+   "Mohammed Majdoub",
+   "Byron S. Villacorta",
+   "Damian L. Stoddard",
+   "Haitham O. Saleh",
+   "Mine G. Ucak-Astarlioglu",
+   "Ahmed Al-Ostaz",
+   "Sasan Nouranian"
+  ],
+  "journal": "ACS Applied Engineering Materials",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-22",
+  "year": 2026,
+  "doi": "10.1021/acsaenm.6c01528",
+  "url": "https://doi.org/10.1021/acsaenm.6c01528",
+  "source": "openalex",
+  "categories": [
+   "Twin-Screw Extrusion",
+   "Computational & Data-Driven"
+  ],
+  "tags": [
+   "Extrusion",
+   "Machine Learning",
+   "Twin-Screw Extrusion"
+  ],
+  "relevance_score": 57,
+  "affiliations": [
+   "University of Mississippi",
+   "U.S. Army Engineer Research and Development Center"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "f3a78c1e75817158",
+  "title": "Composition-dependent reversal of thermal anisotropy and performance evolution in pellet-fed screw-extrusion additive manufacturing of highly filled poly(ether ether ketone)–hexagonal boron nitride composites",
+  "authors": [
+   "Yağız Özbek",
+   "Saher Gul",
+   "Mehmet Yıldız",
+   "Burcu Saner Okan"
+  ],
+  "journal": "Journal of Thermoplastic Composite Materials",
+  "publisher": "SAGE Publishing",
+  "published": "2026-12-22",
+  "year": 2026,
+  "doi": "10.1177/08927057261519821",
+  "url": "https://doi.org/10.1177/08927057261519821",
+  "source": "openalex",
+  "categories": [
+   "Twin-Screw Extrusion",
+   "Mechanism & Kinetics"
+  ],
+  "tags": [
+   "Extrusion",
+   "Impact Energy",
+   "Twin-Screw Extrusion"
+  ],
+  "relevance_score": 57,
+  "affiliations": [
+   "Sabancı Üniversitesi"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "e9989ad1d8ba7365",
+  "title": "Mechanochemical Syntheses of 2-Aminobenzamides and 2-Aminobenzoate Derivatives by Oxidative Ring Opening of Isatins under Solvent-Free Conditions.",
+  "authors": [
+   "Ifeoluwa Samson Ajayi",
+   "Sodeeq Aderotimi Salami",
+   "David Gbenga Oke",
+   "Esther Oremeyi Faboro",
+   "Carsten Bolm"
+  ],
+  "journal": "The Journal of organic chemistry",
+  "publisher": "",
+  "published": "2026-12-22",
+  "year": 2026,
+  "doi": "10.1021/acs.joc.6c01528",
+  "url": "https://doi.org/10.1021/acs.joc.6c01528",
+  "source": "pubmed",
+  "categories": [
+   "Green & Solvent-Free Chemistry",
+   "Ball Milling & Grinding"
+  ],
+  "tags": [
+   "Mechanochemistry",
+   "Milling",
+   "Solvent-Free"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "c724c744fb0e1b48",
+  "title": "Tooth-derived hydroxyapatite-collagen composite adsorbent for the removal of thorium(IV) from aqueous solutions.",
+  "authors": [
+   "Yanzhu Guo",
+   "Xianglin Zhang",
+   "Chenyuan Ren",
+   "Chunquan Ma",
+   "Biying Xu",
+   "Bin Liu",
+   "Fuxiang Song"
+  ],
+  "journal": "Chemosphere",
+  "publisher": "",
+  "published": "2026-12-22",
+  "year": 2026,
+  "doi": "10.1016/j.chemosphere.2026.145199",
+  "url": "https://doi.org/10.1016/j.chemosphere.2026.145199",
+  "source": "pubmed",
+  "categories": [
+   "Ball Milling & Grinding"
+  ],
+  "tags": [
+   "Ball Milling",
+   "Milling"
+  ],
+  "relevance_score": 45,
+  "affiliations": [],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "625b12bd32ee69d2",
+  "title": "Mechanochemistry for SERS Substrate Manufacturing: Materials, Interfaces, and Functional Integration",
+  "authors": [
+   "Brian Youden",
+   "Runqing Jiang",
+   "Yingbo Huang",
+   "Mark Roy Servos",
+   "Ken D. Oakes",
+   "Xu Zhang"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-22",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15014750/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15014750/v1",
+  "source": "openalex",
+  "categories": [
+   "Reactor Engineering & Scale-up",
+   "In-Situ Monitoring"
+  ],
+  "tags": [
+   "Mechanochemistry",
+   "Raman",
+   "Scale-up"
+  ],
+  "relevance_score": 55,
+  "affiliations": [
+   "Cape Breton University",
+   "University of Waterloo"
+  ],
+  "added": "2026-12-23"
+ },
+ {
+  "id": "0c2dabe9e037005b",
+  "title": "Performance and mechanism of magnetic sludge biochar activating peroxydisulfate for the degradation of diclofenac sodium in water.",
+  "authors": [
+   "Nianping Chi",
+   "Yang Luo",
+   "Zhenwen Yang",
+   "Yuanping Li",
+   "Li Lin"
+  ],
+  "journal": "RSC advances",
+  "publisher": "",
+  "published": "2026-12-22",
+  "year": 2026,
+  "doi": "10.1039/d6ra11794e",
+  "url": "https://doi.org/10.1039/d6ra11794e",
+  "source": "pubmed",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Mechanocatalysis & Mechanoredox"
+  ],
+  "tags": [
+   "Ball Milling",
+   "Catalyst",
+   "Milling"
+  ],
+  "relevance_score": 42,
+  "affiliations": [],
+  "added": "2026-12-23"
+ },
+ {
   "id": "f7ae8eb824393a68",
   "title": "Recent Advances in the Synthesis, Characterization and Functional Applications of Benzothiazole Derivatives: A Narrative Review",
   "authors": [
