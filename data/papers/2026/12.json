@@ -78,6 +78,38 @@
   "added": "2026-12-18"
  },
  {
+  "id": "a9b90f12f9398f32",
+  "title": "Synthesis of LixLa(1−x)/3NbO3 and Lithium Ion Transport Performance",
+  "authors": [
+   "Lei Xian",
+   "Bo Li",
+   "Sirong Yu",
+   "Ling-Bin Kong"
+  ],
+  "journal": "Solids",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "10.3390/solids0004690380",
+  "url": "https://doi.org/10.3390/solids0004690380",
+  "source": "openalex",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Mechanical Alloying & Materials"
+  ],
+  "tags": [
+   "Ball Milling",
+   "Milling",
+   "Milling Parameters",
+   "Perovskites"
+  ],
+  "relevance_score": 54,
+  "affiliations": [
+   "Lanzhou University of Technology"
+  ],
+  "added": "2026-12-24"
+ },
+ {
   "id": "a412daa30e4b7a86",
   "title": "Facile Synthesis of Amorphous PolyMOFs for Molecular Sieving.",
   "authors": [
@@ -112,6 +144,131 @@
   "relevance_score": 54,
   "affiliations": [],
   "added": "2026-12-23"
+ },
+ {
+  "id": "8ecdb6bd6ee76818",
+  "title": "Interfacial Lewis Acid-Nucleophile cooperation in mechanochemically assembled ionic polymer/ZnO composites for enhanced CO2-epoxide cycloaddition",
+  "authors": [
+   "Lunbao Chen",
+   "Shiyun Liu",
+   "Zidong Ming",
+   "Tianxiang Zhao"
+  ],
+  "journal": "Chemical Engineering Science",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "10.1016/j.ces.2026.125865",
+  "url": "https://doi.org/10.1016/j.ces.2026.125865",
+  "source": "openalex",
+  "categories": [
+   "General Mechanochemistry"
+  ],
+  "tags": [
+   "Mechanochemistry"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "Guizhou University"
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "4989bf55e7718ed3",
+  "title": "Mechanochemical synthesis and functionalization of carbon-based nanomaterials for environmental remediation: recent advances and perspectives",
+  "authors": [
+   "Amna Ayub",
+   "Abdul Qayyum",
+   "Dimitrios A. Giannakoudakis",
+   "Robert Junga",
+   "Juan Carlos Colmenares",
+   "Małgorzata Wzorek"
+  ],
+  "journal": "Royal Society of Chemistry eBooks",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "10.1039/9781837073191-00279",
+  "url": "https://doi.org/10.1039/9781837073191-00279",
+  "source": "openalex",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Green & Solvent-Free Chemistry"
+  ],
+  "tags": [
+   "Ball Milling",
+   "Mechanochemistry",
+   "Milling",
+   "Solvent-Free"
+  ],
+  "relevance_score": 74,
+  "affiliations": [
+   "Pir Mehr Ali Shah Arid Agriculture University",
+   "Opole University of Technology",
+   "Maria Curie-Skłodowska University",
+   "Institute of Physical Chemistry",
+   "Polish Academy of Sciences"
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "2b1a43b683a8871f",
+  "title": "Synthesis and Evaluation of Boron Enriched Urea Coatings for Controlled Nutrient Release in Maize",
+  "authors": [
+   "Muhammad Farooq Khan",
+   "Nadia Mushtaq",
+   "Saba Jamil",
+   "Muhammad Amir",
+   "Amna Maqsood",
+   "Muhammad Waseem Akbar",
+   "Muhammad Yasir Malik"
+  ],
+  "journal": "Research Square",
+  "publisher": "",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "10.21203/rs.3.rs-11741434/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11741434/v1",
+  "source": "openalex",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Mechanical Alloying & Materials"
+  ],
+  "tags": [
+   "Ball Milling",
+   "High-Energy Milling",
+   "Milling",
+   "Nanoparticles"
+  ],
+  "relevance_score": 58,
+  "affiliations": [
+   "University of Agriculture Faisalabad",
+   "Fauji Fertilizer (Pakistan)"
+  ],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "05984ce5374f58e3",
+  "title": "Surface geometry and mechanochemical feedback in models of gastrulation",
+  "authors": [
+   "Alexander V. Spirov"
+  ],
+  "journal": "arXiv",
+  "publisher": "arXiv",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "",
+  "url": "http://arxiv.org/abs/2612.38740v1",
+  "source": "arxiv",
+  "categories": [
+   "General Mechanochemistry"
+  ],
+  "tags": [
+   "Mechanochemistry"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-24"
  },
  {
   "id": "f574dca363bc4c45",
@@ -385,6 +542,80 @@
   "relevance_score": 52,
   "affiliations": [],
   "added": "2026-12-21"
+ },
+ {
+  "id": "78be19d5f588e51a",
+  "title": "Insights into integrated mechanical and fungal modifications of maize brittle stalk for broad-spectrum adsorptions and high antioxidative capacities of insoluble dietary fibers.",
+  "authors": [
+   "Liu J",
+   "Lan Y",
+   "Wang X",
+   "Peng H",
+   "Zhao G",
+   "Luo L",
+   "Fang Y",
+   "Yang Y",
+   "Kang H",
+   "Wang Y",
+   "Peng L",
+   "Liu P."
+  ],
+  "journal": "Food chemistry",
+  "publisher": "",
+  "published": "2026-12-21",
+  "year": 2026,
+  "doi": "10.1016/j.foodchem.2026.152790",
+  "url": "https://doi.org/10.1016/j.foodchem.2026.152790",
+  "source": "europepmc",
+  "categories": [
+   "Ball Milling & Grinding"
+  ],
+  "tags": [
+   "Ball Milling",
+   "Milling"
+  ],
+  "relevance_score": 45,
+  "affiliations": [],
+  "added": "2026-12-24"
+ },
+ {
+  "id": "559d0cf797c27b57",
+  "title": "Interfacial engineering of CNT@1T-MoS2 with expanded interlayers for enhanced Zn-ion transport in flexible aqueous batteries",
+  "authors": [
+   "Badshah Ullah",
+   "Amjad Khan",
+   "Aftab Ahmad",
+   "Naseem Khan",
+   "Noor Ullah",
+   "Sayyar Ali Shah",
+   "Rui-Min Cai",
+   "Tian-Yu Wang",
+   "Xiaoqing Ming",
+   "Ding-Tao Ma",
+   "Hong-Shuai Hou",
+   "M. A. Hamid",
+   "Habib Ullah",
+   "Liang Tian"
+  ],
+  "journal": "Advanced Composites and Hybrid Materials",
+  "publisher": "",
+  "published": "2026-12-21",
+  "year": 2026,
+  "doi": "10.1007/s42114-026-02233-4",
+  "url": "https://doi.org/10.1007/s42114-026-02233-4",
+  "source": "semanticscholar",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Computational & Data-Driven"
+  ],
+  "tags": [
+   "Ball Milling",
+   "DFT",
+   "Milling"
+  ],
+  "relevance_score": 51,
+  "affiliations": [],
+  "added": "2026-12-24"
  },
  {
   "id": "536111bb2044ea73",
