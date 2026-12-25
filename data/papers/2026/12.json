@@ -78,6 +78,207 @@
   "added": "2026-12-18"
  },
  {
+  "id": "cac4b18153b7024e",
+  "title": "Cocrystal-Assisted Mechanochemical Synthesis of Triazine-Perylenediimide Polymers for Photocatalytic Hydrogen Evolution",
+  "authors": [
+   "Xiaolin Ma",
+   "Penglian Gao",
+   "Xiaoran Zhang",
+   "Peng Huang",
+   "Daming Feng",
+   "Fengxia Wei",
+   "Chunhua Ge"
+  ],
+  "journal": "ACS Applied Polymer Materials",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-24",
+  "year": 2026,
+  "doi": "10.1021/acsapm.6c03602",
+  "url": "https://doi.org/10.1021/acsapm.6c03602",
+  "source": "openalex",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Cocrystals & Pharmaceutical Solids",
+   "Green & Solvent-Free Chemistry"
+  ],
+  "tags": [
+   "Atom Economy",
+   "Ball Milling",
+   "Cocrystals",
+   "E-Factor",
+   "Mechanochemistry",
+   "Milling",
+   "Supramolecular"
+  ],
+  "relevance_score": 92,
+  "affiliations": [
+   "Liaoning University",
+   "Zhejiang University",
+   "UNSW Sydney"
+  ],
+  "added": "2026-12-25"
+ },
+ {
+  "id": "6b0350ba2552af18",
+  "title": "CoGEF, EFEI and Newton Trajectories: The Role of Boundary Conditions in Mechanochemistry",
+  "authors": [
+   "Wafa Maftuhin",
+   "Michael Walter"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-24",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15014876/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15014876/v1",
+  "source": "openalex",
+  "categories": [
+   "Computational & Data-Driven"
+  ],
+  "tags": [
+   "DFT",
+   "Mechanochemistry"
+  ],
+  "relevance_score": 52,
+  "affiliations": [
+   "King Fahd University of Petroleum and Minerals",
+   "University of Freiburg",
+   "Fraunhofer Institute for Mechanics of Materials"
+  ],
+  "added": "2026-12-25"
+ },
+ {
+  "id": "5dac638e0d42f12e",
+  "title": "Sub-micron Magnesium-Zinc spinel Ferrite: Structural-Electrical properties and biostimulatory Effect on Chlorella sorokiniana for sequential Biodiesel-Bioethanol production.",
+  "authors": [
+   "Mostafa Elshobary",
+   "Abdehameed Elkabash",
+   "Abdelraheem El-Shanshoury",
+   "Ahmed M Henaish",
+   "Mostafa M El-Sheekh"
+  ],
+  "journal": "Bioresource technology",
+  "publisher": "",
+  "published": "2026-12-24",
+  "year": 2026,
+  "doi": "10.1016/j.biortech.2026.136552",
+  "url": "https://doi.org/10.1016/j.biortech.2026.136552",
+  "source": "pubmed",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Mechanical Alloying & Materials"
+  ],
+  "tags": [
+   "Ball Milling",
+   "High-Energy Milling",
+   "Milling"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-12-25"
+ },
+ {
+  "id": "1cd5a11ebd132a09",
+  "title": "From Nature to Nature: Valorisation of agricultural residues into PLA-based thermoformed products through pilot-scale processing and life cycle assessment",
+  "authors": [
+   "Francesca Mazzolini",
+   "Stefano Bianchi",
+   "Arianna Paini",
+   "Paola Marchese",
+   "Micaela Vannini",
+   "Laura Sisti",
+   "Andrea Saccani",
+   "Giuseppe Vignali",
+   "Silvia Folloni",
+   "Annamaria Celli"
+  ],
+  "journal": "Materials Today Communications",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-24",
+  "year": 2026,
+  "doi": "10.1016/j.mtcomm.2026.117018",
+  "url": "https://doi.org/10.1016/j.mtcomm.2026.117018",
+  "source": "openalex",
+  "categories": [
+   "Twin-Screw Extrusion",
+   "Reactor Engineering & Scale-up"
+  ],
+  "tags": [
+   "Extrusion",
+   "Scale-up",
+   "Twin-Screw Extrusion"
+  ],
+  "relevance_score": 54,
+  "affiliations": [
+   "University of Bologna",
+   "University of Parma"
+  ],
+  "added": "2026-12-25"
+ },
+ {
+  "id": "09c6ba2640fd38aa",
+  "title": "Dataset of the article: Effect of selective distribution of MWCNTs on the solid-state rheological and dielectric properties of blends",
+  "authors": [
+   "Claudia Roman",
+   "Moisés García-Morales",
+   "Marius Andrei Olariu",
+   "Tony McNally"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "publisher": "European Organization for Nuclear Research",
+  "published": "2026-12-24",
+  "year": 2026,
+  "doi": "10.5281/zenodo.25598986",
+  "url": "https://doi.org/10.5281/zenodo.25598986",
+  "source": "openalex",
+  "categories": [
+   "Twin-Screw Extrusion"
+  ],
+  "tags": [
+   "Extrusion",
+   "Twin-Screw Extrusion"
+  ],
+  "relevance_score": 42,
+  "affiliations": [
+   "Universidad de Huelva",
+   "Gheorghe Asachi Technical University of Iași",
+   "University of Warwick"
+  ],
+  "added": "2026-12-25"
+ },
+ {
+  "id": "f6b1bb8b8d5581be",
+  "title": "MXene-based composites for hydrogen evolution reaction: Recent progress, challenges, and future perspectives",
+  "authors": [
+   "Shweta Bhatt",
+   "Banshidhar",
+   "Youngil Lee"
+  ],
+  "journal": "Next Energy",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "10.1016/j.nxener.2026.101264",
+  "url": "https://doi.org/10.1016/j.nxener.2026.101264",
+  "source": "openalex",
+  "categories": [
+   "Ball Milling & Grinding",
+   "In-Situ Monitoring",
+   "Mechanical Alloying & Materials"
+  ],
+  "tags": [
+   "Ball Milling",
+   "In-Situ",
+   "Milling",
+   "Perovskites"
+  ],
+  "relevance_score": 45,
+  "affiliations": [
+   "Siddharth University"
+  ],
+  "added": "2026-12-25"
+ },
+ {
   "id": "a9b90f12f9398f32",
   "title": "Synthesis of LixLa(1−x)/3NbO3 and Lithium Ion Transport Performance",
   "authors": [
@@ -246,6 +447,42 @@
    "Fauji Fertilizer (Pakistan)"
   ],
   "added": "2026-12-24"
+ },
+ {
+  "id": "1d9025eb25fc177f",
+  "title": "Mechanosynthesis, Biological Evaluation, and In Silico Investigation of Novel 2,6-Difluorobenzamide Derivatives",
+  "authors": [
+   "Diyana Dimitrova",
+   "Iliyan Ivanov",
+   "Dimitar G. Bojilov",
+   "Martín Urgilés-Recalde",
+   "Yunierkis Pérez-Castillo",
+   "Paraskev T. Nedialkov",
+   "Stanimir P. Manolov"
+  ],
+  "journal": "Molecules",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "10.3390/molecules0004756973",
+  "url": "https://doi.org/10.3390/molecules0004756973",
+  "source": "openalex",
+  "categories": [
+   "Ball Milling & Grinding"
+  ],
+  "tags": [
+   "Ball Milling",
+   "Mechanochemistry",
+   "Mechanosynthesis",
+   "Milling"
+  ],
+  "relevance_score": 69,
+  "affiliations": [
+   "Plovdiv University",
+   "Universidad de Las Américas",
+   "Medical University of Sofia"
+  ],
+  "added": "2026-12-25"
  },
  {
   "id": "05984ce5374f58e3",
