@@ -35,6 +35,80 @@
   "added": "2026-12-08"
  },
  {
+  "id": "3eabb9541f8d0cbe",
+  "title": "Antimicrobial performance and mechanical characterization of boron-enhanced PLA filaments for FDM applications",
+  "authors": [
+   "Murat Demir",
+   "Sevda Demir",
+   "Fikrettin Şahin",
+   "Yasemin Seki"
+  ],
+  "journal": "International Journal of Clothing Science and Technology",
+  "publisher": "Emerald Publishing Limited",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1108/ijcst-07-2026-0156",
+  "url": "https://doi.org/10.1108/ijcst-07-2026-0156",
+  "source": "openalex",
+  "categories": [
+   "Twin-Screw Extrusion"
+  ],
+  "tags": [
+   "Extrusion",
+   "Screw Extrusion",
+   "Twin-Screw Extrusion"
+  ],
+  "relevance_score": 54,
+  "affiliations": [
+   "Dokuz Eylül University",
+   "Yeditepe University"
+  ],
+  "added": "2026-12-31"
+ },
+ {
+  "id": "c38cf1e3fdbbc3cd",
+  "title": "Mechanochemistry as a Green Tool for Organic Synthesis: Advancing Sustainable C-C and C-Heteroatom Bond Formation",
+  "authors": [
+   "Vrushabh Patil",
+   "Ganesh Gadekar",
+   "Bahubali patil",
+   "Swati Dilip Patil",
+   "Nishant Patil"
+  ],
+  "journal": "Current Green Chemistry",
+  "publisher": "Bentham Science Publishers Ltd.",
+  "published": "2026-12-29",
+  "year": 2026,
+  "doi": "10.2174/0122133461508158261223080553",
+  "url": "https://doi.org/10.2174/0122133461508158261223080553",
+  "source": "crossref",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Liquid-Assisted Grinding",
+   "Green & Solvent-Free Chemistry",
+   "Organic Mechanosynthesis",
+   "Reactor Engineering & Scale-up",
+   "Mechanocatalysis & Mechanoredox"
+  ],
+  "tags": [
+   "Aldol Reaction",
+   "Ball Milling",
+   "Cross-Coupling",
+   "Green Chemistry",
+   "Grinding",
+   "Liquid-Assisted Grinding",
+   "Mechanochemistry",
+   "Milling Parameters",
+   "Organic Synthesis",
+   "Scale-up",
+   "Solvent-Free",
+   "Suzuki Coupling"
+  ],
+  "relevance_score": 100,
+  "affiliations": [],
+  "added": "2026-12-31"
+ },
+ {
   "id": "3ec05292ef120487",
   "title": "Nitrogen‐Containing Heterocycles in Anticancer Drug Discovery: Nonconventional Synthetic Strategies and FDA‐Approved Therapeutics (2016–September 2026)",
   "authors": [
@@ -123,6 +197,34 @@
    "University of Lisbon"
   ],
   "added": "2026-12-30"
+ },
+ {
+  "id": "34ef4279dffeaaf9",
+  "title": "Twin-Screw Extrusion in a Single Step of Polypropylene Foams Reinforced by Cellulose Nanofillers and Lignin",
+  "authors": [
+   "Loubna Lemkhanter",
+   "Laurence Foulon",
+   "Florence Etienne",
+   "Véronique Aguié-Béghin",
+   "Françoise Berzin"
+  ],
+  "journal": "Preprints.org",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "published": "2026-12-29",
+  "year": 2026,
+  "doi": "10.20944/preprints202612.3139.v1",
+  "url": "https://doi.org/10.20944/preprints202612.3139.v1",
+  "source": "openalex",
+  "categories": [
+   "Twin-Screw Extrusion"
+  ],
+  "tags": [
+   "Extrusion",
+   "Twin-Screw Extrusion"
+  ],
+  "relevance_score": 49,
+  "affiliations": [],
+  "added": "2026-12-31"
  },
  {
   "id": "ee961eb82e48728d",
@@ -325,6 +427,46 @@
   "relevance_score": 90,
   "affiliations": [],
   "added": "2026-12-18"
+ },
+ {
+  "id": "43f4c7a88f57f061",
+  "title": "Conventional and green synthesis of nanoparticles: Methods, challenges, and machine learning-assisted optimization",
+  "authors": [
+   "Noreen Abbas",
+   "Muhammad Azhar Hayat Nawaz",
+   "Mohsin Ejaz",
+   "Shehzada Muhammad Sajid Jillani",
+   "Muhammad Salim Mansha"
+  ],
+  "journal": "Results in Engineering",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-28",
+  "year": 2026,
+  "doi": "10.1016/j.rineng.2026.114991",
+  "url": "https://doi.org/10.1016/j.rineng.2026.114991",
+  "source": "openalex",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Computational & Data-Driven",
+   "Green & Solvent-Free Chemistry",
+   "Mechanical Alloying & Materials",
+   "Reactor Engineering & Scale-up"
+  ],
+  "tags": [
+   "Ball Milling",
+   "Green Synthesis",
+   "Machine Learning",
+   "Milling",
+   "Nanoparticles",
+   "Scale-up"
+  ],
+  "relevance_score": 69,
+  "affiliations": [
+   "Northeast Forestry University",
+   "King Fahd University of Petroleum and Minerals",
+   "Sakarya University"
+  ],
+  "added": "2026-12-31"
  },
  {
   "id": "181263db62c61d04",
@@ -1904,6 +2046,30 @@
    "Xiangtan University"
   ],
   "added": "2026-12-18"
+ },
+ {
+  "id": "192aad7ccfff0d06",
+  "title": "Mechanochemistry Beyond Grinding: From Polymer Deconstruction to Nonequilibrium Inorganic Materials and Elemental Circularity",
+  "authors": [
+   "Kunihiko Kato"
+  ],
+  "journal": "e-Journal of Soft Materials",
+  "publisher": "Society of Rubber Industry, Japan",
+  "published": "2026-12-17",
+  "year": 2026,
+  "doi": "10.2324/ejsm.15.19",
+  "url": "https://doi.org/10.2324/ejsm.15.19",
+  "source": "crossref",
+  "categories": [
+   "Ball Milling & Grinding"
+  ],
+  "tags": [
+   "Grinding",
+   "Mechanochemistry"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-12-31"
  },
  {
   "id": "dbeca83d494dc18c",
