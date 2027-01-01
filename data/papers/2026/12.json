@@ -1,5 +1,36 @@
 [
  {
+  "id": "bdda9795d88fc557",
+  "title": "Microstructure Modulated Fe-Si-Al Electromagnetic Shielding Materials.",
+  "authors": [
+   "Bao A",
+   "Yang K",
+   "Wang C",
+   "Zhang D",
+   "Yang J",
+   "Ma Z."
+  ],
+  "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1002/smll.77532",
+  "url": "https://doi.org/10.1002/smll.77532",
+  "source": "europepmc",
+  "categories": [
+   "Ball Milling & Grinding",
+   "Mechanism & Kinetics"
+  ],
+  "tags": [
+   "Ball Milling",
+   "Milling",
+   "Milling-Induced"
+  ],
+  "relevance_score": 48,
+  "affiliations": [],
+  "added": "2027-01-01"
+ },
+ {
   "id": "a5b7926d1b4044bf",
   "title": "Pharmaceutical Co-Crystals: Recent Advances in Improving Solubility, Dissolution and Bioavailability of Poorly Water-Soluble Drugs",
   "authors": [
@@ -35,6 +66,42 @@
   "added": "2026-12-08"
  },
  {
+  "id": "5a07d578417f3133",
+  "title": "Molten Sulfur Consolidates Electrolyte Networks for High-Loading All-Solid-State Lithium-Sulfur Batteries.",
+  "authors": [
+   "Fan Q",
+   "Li X",
+   "Fazal MW",
+   "Bi D",
+   "Ji S",
+   "Gu Q",
+   "Arhatari B",
+   "Zhang S",
+   "Cai Q",
+   "Lynch P",
+   "Rowlands S",
+   "Yu B",
+   "Chen YI."
+  ],
+  "journal": "ACS nano",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1021/acsnano.6c15818",
+  "url": "https://doi.org/10.1021/acsnano.6c15818",
+  "source": "europepmc",
+  "categories": [
+   "Ball Milling & Grinding"
+  ],
+  "tags": [
+   "Ball Milling",
+   "Milling"
+  ],
+  "relevance_score": 45,
+  "affiliations": [],
+  "added": "2027-01-01"
+ },
+ {
   "id": "3eabb9541f8d0cbe",
   "title": "Antimicrobial performance and mechanical characterization of boron-enhanced PLA filaments for FDM applications",
   "authors": [
@@ -64,6 +131,114 @@
    "Yeditepe University"
   ],
   "added": "2026-12-31"
+ },
+ {
+  "id": "31948b72261d93fe",
+  "title": "The impact of synthesis methods on the characteristics of Ni-MOF-74",
+  "authors": [
+   "Jeesica Hermayanti Pratama",
+   "Witri Wahyu Lestari",
+   "Triyanda Gunawan"
+  ],
+  "journal": "Communications in Science and Technology",
+  "publisher": "Komunitas Ilmuwan dan Profesional Muslim Indonesia",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.21924/cst.11.2.2026.2011",
+  "url": "https://doi.org/10.21924/cst.11.2.2026.2011",
+  "source": "openalex",
+  "categories": [
+   "MOF & Framework Mechanosynthesis",
+   "In-Situ Monitoring"
+  ],
+  "tags": [
+   "MOFs",
+   "Mechanochemistry",
+   "PXRD"
+  ],
+  "relevance_score": 51,
+  "affiliations": [
+   "Universitas Sebelas Maret",
+   "Institut Teknologi Sepuluh Nopember"
+  ],
+  "added": "2027-01-01"
+ },
+ {
+  "id": "1e7829f1787fb380",
+  "title": "A Solid-Solution Strategy for Stabilizing a Metastable Polymorph Lattice with Simultaneous Permeability Tuning and Trace Detection",
+  "authors": [
+   "Huimin Li",
+   "Lei Wang",
+   "Changlin Yao",
+   "Jinke Jiang",
+   "Bozhang Li",
+   "Xu Zhang",
+   "Chunkui Qin",
+   "Wulei Fan",
+   "Kangning Sun",
+   "Jiajun Li",
+   "Weiliu Fan",
+   "Xutang Tao"
+  ],
+  "journal": "Crystal Growth & Design",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1021/acs.cgd.6c01594",
+  "url": "https://doi.org/10.1021/acs.cgd.6c01594",
+  "source": "openalex",
+  "categories": [
+   "Liquid-Assisted Grinding",
+   "Cocrystals & Pharmaceutical Solids",
+   "Ball Milling & Grinding",
+   "Mechanism & Kinetics"
+  ],
+  "tags": [
+   "Cocrystals",
+   "Grinding",
+   "Liquid-Assisted Grinding",
+   "Phase Transformation",
+   "Polymorphism"
+  ],
+  "relevance_score": 69,
+  "affiliations": [
+   "Shandong University",
+   "Ludong University"
+  ],
+  "added": "2027-01-01"
+ },
+ {
+  "id": "e8c44246442131a1",
+  "title": "Mechanochemical restructuring and surface chemistry modulation of lithium extraction residues from spent LiMn2O4 batteries enable efficient Hg0 removal from oxy-fuel combustion flue gas",
+  "authors": [
+   "Jiahao Huang",
+   "Mengli Zhou",
+   "Yipeng Wang",
+   "Mantang Chen",
+   "Xuehui Sun",
+   "Peijian Sun",
+   "Cong Nie",
+   "Yang Xu"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-30",
+  "year": 2026,
+  "doi": "10.1016/j.cej.2026.185924",
+  "url": "https://doi.org/10.1016/j.cej.2026.185924",
+  "source": "openalex",
+  "categories": [
+   "General Mechanochemistry"
+  ],
+  "tags": [
+   "Mechanochemistry"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "Shandong University",
+   "China Tobacco"
+  ],
+  "added": "2027-01-01"
  },
  {
   "id": "c38cf1e3fdbbc3cd",
